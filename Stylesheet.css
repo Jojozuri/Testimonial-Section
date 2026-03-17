@@ -1,0 +1,90 @@
+body{
+    justify-content: center;
+    align-content: center;
+    background-color: azure;
+}
+
+.Container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 40px;
+    padding-top: 40px;
+    gap: 40px;
+
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.Daniel, .Jonathan, .Jeanette, .Patrick, .Kira{
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: -4px 4px 8px rgba(0, 0, 0, 0.1);
+
+}
+
+.Daniel {
+    background-color: hsl(263, 55%, 52%);
+    color: whitesmoke;
+    grid-column: span 2;
+    position: relative;
+
+}
+
+.quote{
+    position: absolute;
+    top: 24px;
+    right: 40px;
+    z-index: 0;
+}
+
+.Jonathan{
+    background-color: hsl(217, 19%, 35%);
+    color: whitesmoke;
+}
+
+.Jeanette{
+    background-color: hsl(0, 0%, 100%);
+}
+
+
+.Patrick{
+     background-color: hsl(219, 29%, 14%);
+     color: whitesmoke;
+     grid-column: span 2;
+   
+}
+
+.Kira{
+    background-color: hsl(0, 0%, 100%);
+    grid-row: span 2;
+}
+
+.note-1{
+    font-weight: bolder;
+    position: relative;
+}
+
+.note-2{
+    font-size: small;
+    font-style: normal;
+    line-height: 18px;
+    position: relative;
+}
+
+.tag{
+    font-size: smaller;
+    font-style: normal;
+}
+
+.card-details{
+    display: flex;
+    gap: 16px;
+}
+
+.attribution { font-size: 11px; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
+ 
